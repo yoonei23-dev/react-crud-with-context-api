@@ -3,7 +3,6 @@ import axios from 'axios'
 
 export default function Create() {
     const [formData, setFormData] = useState({})
-    //testing
     const getData = (event) => {
         let { name, value } = event.target;
 
