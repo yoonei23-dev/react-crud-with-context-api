@@ -3,3 +3,10 @@
   flex-direction: column;
   gap: 20px;
 }
+
+.grid-item{
+  width: 300px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
